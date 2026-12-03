@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semana de Natal Pronta · 60 Atividades para a Educação Infantil</title>
+<meta name="description" content="60 atividades de Natal para a Educação Infantil, organizadas em 5 dias de aula, com código BNCC em cada folha. Imprima e use.">
+
+<!-- META PIXEL: cole aqui o código do pixel deste produto -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700;800;900&family=Gochi+Hand&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --paper:#FBF6EC;
+  --paper-2:#F4EBDA;
+  --white:#FFFFFF;
+  --ink:#1E1A17;
+  --ink-soft:#5B524A;
+  --red:#C8102E;
+  --red-deep:#8E0B20;
+  --pine:#0F5132;
+  --pine-soft:#E3EFE7;
+  --gold:#E0A526;
+  --gold-soft:#FBEFD2;
+  --line:#E6DCC8;
+  --display:"Young Serif", Georgia, serif;
+  --body:"Figtree", system-ui, sans-serif;
+  --hand:"Gochi Hand", cursive;
+  --radius:22px;
+  --shadow:0 2px 0 rgba(30,26,23,.04), 0 18px 40px -18px rgba(30,26,23,.28);
+  --shadow-lg:0 30px 70px -25px rgba(30,26,23,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--body);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.28 0 0 0 0 0.2 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main,header,footer,.topbar{position:relative;z-index:1}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px, 92vw);margin:0 auto}
+.narrow{width:min(860px, 92vw);margin:0 auto}
+
+/* ---------- TOP BAR ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:var(--red);
+  color:#fff;text-align:center;
+  font-weight:700;font-size:.95rem;letter-spacing:.01em;
+  padding:.62rem 1rem;
+  box-shadow:0 6px 18px -10px rgba(142,11,32,.7);
+}
+.topbar::after{
+  content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;
+  background:repeating-linear-gradient(-45deg,var(--red) 0 10px,#fff 10px 20px);
+  opacity:.9;
+}
+.topbar b{
+  display:inline-block;min-width:4.2ch;
+  background:#fff;color:var(--red);
+  border-radius:8px;padding:.05rem .45rem;margin-left:.3rem;
+  font-variant-numeric:tabular-nums;
+}
+
+/* ---------- HERO ---------- */
+.hero{
+  padding:4.2rem 0 5rem;
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 55% at 92% 18%, rgba(200,16,46,.13), transparent 70%),
+    radial-gradient(45% 50% at 6% 90%, rgba(15,81,50,.14), transparent 70%),
+    radial-gradient(30% 30% at 55% 0%, rgba(224,165,38,.16), transparent 70%);
+}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.flake{
+  position:absolute;top:-12px;border-radius:50%;
+  background:#fff;box-shadow:0 0 0 1px rgba(30,26,23,.06);
+  animation:fall linear infinite;
+}
+@keyframes fall{
+  to{transform:translate3d(var(--dx,20px),110vh,0)}
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--pine);color:#fff;
+  font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  padding:.5rem .9rem;border-radius:999px;
+  transform:rotate(-1.5deg);
+}
+.eyebrow i{font-style:normal;font-size:1rem}
+.hero h1{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem, 4.2vw, 3.25rem);
+  line-height:1.08;letter-spacing:-.01em;
+  margin:1.3rem 0 1.1rem;
+}
+.hero h1 em{
+  font-style:normal;color:var(--red);
+  position:relative;white-space:nowrap;
+}
+.hero h1 em::after{
+  content:"";position:absolute;left:-2%;right:-2%;bottom:.02em;height:.32em;z-index:-1;
+  background:var(--gold-soft);border-radius:6px;transform:rotate(-1deg);
+}
+.hero-grid > div{min-width:0}
+.hero .sub{font-size:1.12rem;color:var(--ink-soft);max-width:34rem}
+.hero .sub strong{color:var(--ink)}
+.chips{
+  display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:.7rem;
+  margin:1.8rem 0 2rem;max-width:34rem;
+}
+.chip{
+  display:flex;align-items:center;gap:.7rem;
+  background:var(--white);border:1.5px solid var(--line);
+  border-radius:16px;padding:.7rem .85rem;
+  font-weight:700;font-size:.93rem;line-height:1.25;
+  transition:transform .25s ease, border-color .25s ease;
+}
+.chip:hover{transform:translateY(-3px) rotate(-1deg);border-color:var(--red)}
+.chip span{
+  flex:none;width:38px;height:38px;border-radius:12px;
+  display:grid;place-items:center;font-size:1.15rem;
+  background:var(--pine-soft);
+}
+.chip:nth-child(2) span{background:var(--gold-soft)}
+.chip:nth-child(3) span{background:#FBE3E6}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.4rem}
+.micro{font-size:.9rem;color:var(--ink-soft)}
+.micro b{color:var(--pine)}
+
+/* ---------- BUTTON ---------- */
+.btn{
+  --b:var(--pine);
+  position:relative;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  background:var(--b);color:#fff;text-decoration:none;
+  font-weight:900;font-size:1.05rem;letter-spacing:.02em;text-transform:uppercase;
+  padding:1.1rem 1.8rem;border-radius:16px;border:0;cursor:pointer;
+  box-shadow:0 6px 0 #093a24, 0 18px 30px -12px rgba(15,81,50,.6);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.btn::before{
+  content:"";position:absolute;top:0;bottom:0;width:38%;left:-60%;
+  background:linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent);
+  transform:skewX(-20deg);
+  animation:shine 3.6s ease-in-out infinite;
+}
+@keyframes shine{0%,62%{left:-60%}100%{left:130%}}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #093a24, 0 8px 18px -10px rgba(15,81,50,.6)}
+.btn .arr{transition:transform .25s ease}
+.btn:hover .arr{transform:translateX(5px) rotate(-8deg)}
+.btn.red{--b:var(--red);box-shadow:0 6px 0 var(--red-deep), 0 18px 30px -12px rgba(200,16,46,.6)}
+.btn.red:active{box-shadow:0 2px 0 var(--red-deep)}
+.btn.full{width:100%}
+
+/* ---------- CAROUSEL ---------- */
+.stage-wrap{position:relative}
+.stage-note{
+  position:absolute;top:-2.2rem;right:0;
+  font-family:var(--hand);font-size:1.35rem;color:var(--red);
+  transform:rotate(3deg);
+}
+.stage{
+  position:relative;height:clamp(420px, 52vw, 560px);
+  perspective:1400px;touch-action:pan-y;user-select:none;
+}
+.sheet{
+  position:absolute;left:50%;top:50%;
+  width:min(330px, 66vw);aspect-ratio:420/594;
+  transform:translate(-50%,-50%);
+  border-radius:10px;overflow:hidden;
+  background:#fff;
+  box-shadow:var(--shadow-lg);
+  transition:transform .6s cubic-bezier(.2,.8,.2,1), opacity .5s ease, filter .5s ease;
+  cursor:zoom-in;
+}
+.sheet svg{width:100%;height:100%}
+.sheet .zoom{
+  position:absolute;right:10px;bottom:10px;
+  background:rgba(30,26,23,.85);color:#fff;
+  font-size:.72rem;font-weight:800;letter-spacing:.04em;
+  padding:.35rem .6rem;border-radius:999px;
+  opacity:0;transform:translateY(6px);transition:.25s ease;
+}
+.sheet.is-active:hover .zoom{opacity:1;transform:none}
+.sheet.is-active{transform:translate(-50%,-50%) rotate(-1.5deg);z-index:5}
+.sheet.is-active:hover{transform:translate(-50%,-52%) rotate(0deg) scale(1.015)}
+.sheet.is-prev{transform:translate(-112%,-48%) rotate(-9deg) scale(.8);z-index:3;opacity:.75;filter:saturate(.7)}
+.sheet.is-next{transform:translate(12%,-48%) rotate(8deg) scale(.8);z-index:3;opacity:.75;filter:saturate(.7)}
+.sheet.is-hidden{transform:translate(-50%,-44%) scale(.6);opacity:0;z-index:1;pointer-events:none}
+.stage-ctrl{
+  display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1.2rem;
+}
+.arrow{
+  width:46px;height:46px;border-radius:50%;
+  border:1.5px solid var(--ink);background:#fff;color:var(--ink);
+  font-size:1.4rem;line-height:1;cursor:pointer;
+  transition:background .2s ease, color .2s ease, transform .2s ease;
+}
+.arrow:hover{background:var(--ink);color:#fff;transform:scale(1.08)}
+.count{font-weight:800;font-variant-numeric:tabular-nums;min-width:4ch;text-align:center}
+.hint{text-align:center;font-size:.85rem;color:var(--ink-soft);margin-top:.4rem}
+
+/* ---------- SECTIONS ---------- */
+section{padding:5.2rem 0;position:relative}
+.kicker{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--red);margin-bottom:.8rem;
+}
+h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(1.8rem, 3.4vw, 2.6rem);line-height:1.12;letter-spacing:-.01em;
+}
+.lead{color:var(--ink-soft);font-size:1.08rem;margin-top:.8rem;max-width:40rem}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+
+/* para quem */
+.who{background:var(--white);border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.who-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:2.6rem}
+.who-card{
+  position:relative;padding:2.1rem 2rem 2rem;border-radius:var(--radius);
+  background:var(--paper);border:1.5px solid var(--line);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;
+}
+.who-card:nth-child(2){transform:translateY(2.2rem)}
+.who-card:hover{transform:translateY(-6px) rotate(-.8deg);box-shadow:var(--shadow)}
+.who-card:nth-child(2):hover{transform:translateY(1.6rem) rotate(.8deg)}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:900;letter-spacing:.14em;
+  padding:.4rem .75rem;border-radius:8px;color:#fff;background:var(--red);
+}
+.who-card:nth-child(2) .tag{background:var(--pine)}
+.who-card h3{font-family:var(--display);font-weight:400;font-size:1.55rem;margin:1rem 0 .6rem}
+.who-card p{color:var(--ink-soft)}
+.who-card .doodle{
+  position:absolute;right:1.4rem;top:1.3rem;font-size:2rem;
+  transition:transform .5s cubic-bezier(.3,1.6,.5,1);
+}
+.who-card:hover .doodle{transform:rotate(-18deg) scale(1.2)}
+
+/* vantagens */
+.adv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.8rem}
+.adv{
+  background:var(--white);border-radius:var(--radius);padding:1.6rem 1.4rem 1.7rem;
+  border:1.5px solid var(--line);position:relative;overflow:hidden;
+  transition:transform .3s ease, border-color .3s ease;
+}
+.adv:nth-child(even){margin-top:1.6rem}
+.adv:hover{transform:translateY(-6px);border-color:var(--gold)}
+.adv .n{
+  font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--red);
+  display:block;margin-bottom:.9rem;transition:transform .4s cubic-bezier(.3,1.6,.5,1);
+}
+.adv:hover .n{transform:scale(1.18) rotate(-6deg)}
+.adv h3{font-size:1.08rem;font-weight:800;margin-bottom:.4rem}
+.adv p{font-size:.95rem;color:var(--ink-soft)}
+.adv::after{
+  content:"";position:absolute;right:-30px;bottom:-30px;width:90px;height:90px;border-radius:50%;
+  background:var(--pine-soft);transition:transform .4s ease;
+}
+.adv:hover::after{transform:scale(1.6)}
+
+/* mapa */
+.map{
+  background:
+    radial-gradient(50% 60% at 100% 0%, rgba(224,165,38,.18), transparent 70%),
+    var(--pine);
+  color:#fff;
+}
+.map .kicker{color:var(--gold)}
+.map .lead{color:rgba(255,255,255,.78)}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:2.8rem}
+.day{
+  background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.4rem 1.2rem 1.5rem;
+  display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1), background .3s ease;
+}
+.day:nth-child(2n){transform:translateY(1.4rem)}
+.day:hover{background:rgba(255,255,255,.12);transform:translateY(-6px)}
+.day:nth-child(2n):hover{transform:translateY(.8rem)}
+.day .dn{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:.74rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+}
+.day .dn b{
+  background:var(--gold);color:var(--pine);border-radius:999px;padding:.2rem .55rem;letter-spacing:.04em;
+}
+.day h3{font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.15}
+.day p{font-size:.9rem;color:rgba(255,255,255,.82)}
+.day .bncc{
+  margin-top:auto;font-size:.76rem;font-weight:800;letter-spacing:.06em;
+  background:#fff;color:var(--pine);border-radius:10px;padding:.45rem .6rem;
+}
+.day .goal{font-size:.84rem;border-top:1px dashed rgba(255,255,255,.3);padding-top:.6rem}
+.day .goal::before{content:"Meta: ";font-weight:800;color:var(--gold)}
+.map-note{
+  margin-top:3.4rem;display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center;
+  background:rgba(0,0,0,.16);border-radius:var(--radius);padding:1.4rem 1.6rem;
+}
+.map-note .ic{font-size:2.2rem}
+.map-note p{color:rgba(255,255,255,.88)}
+
+/* material */
+.list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem 1.2rem;margin-top:2.6rem}
+.li{
+  display:flex;gap:.75rem;align-items:flex-start;
+  background:var(--white);border:1.5px solid var(--line);border-radius:16px;padding:1rem 1.1rem;
+  font-weight:600;transition:transform .25s ease, border-color .25s ease;
+}
+.li:hover{transform:translateX(4px);border-color:var(--pine)}
+.ck{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--pine);color:#fff;
+  display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:1px;
+}
+
+/* bonus */
+.bonus{
+  background:
+    radial-gradient(40% 60% at 0% 100%, rgba(200,16,46,.12), transparent 70%),
+    var(--paper-2);
+}
+.bonus-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;margin-top:2.6rem}
+.bn{
+  position:relative;background:var(--white);border-radius:var(--radius);
+  padding:1.7rem 1.6rem 1.6rem 5.6rem;border:1.5px solid var(--line);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;
+}
+.bn:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:var(--shadow)}
+.bn .gift{
+  position:absolute;left:1.4rem;top:1.6rem;width:52px;height:52px;border-radius:14px;
+  background:var(--red);display:grid;place-items:center;font-size:1.5rem;
+  transition:transform .5s cubic-bezier(.3,1.6,.5,1);
+}
+.bn:nth-child(even) .gift{background:var(--pine)}
+.bn:hover .gift{transform:rotate(14deg) scale(1.12)}
+.bn .lbl{font-size:.72rem;font-weight:900;letter-spacing:.14em;color:var(--red)}
+.bn:nth-child(even) .lbl{color:var(--pine)}
+.bn h3{font-size:1.12rem;font-weight:800;margin:.3rem 0 .35rem}
+.bn p{font-size:.95rem;color:var(--ink-soft)}
+.bn .val{display:inline-block;margin-top:.6rem;font-size:.84rem;font-weight:700;color:var(--ink-soft)}
+.bn .val s{opacity:.7}
+.bn .val b{color:var(--pine)}
+
+/* cta mid */
+.mid-cta{padding:3.4rem 0;text-align:center}
+.risk{
+  display:inline-flex;align-items:center;gap:.9rem;margin-top:1rem;
+  font-weight:800;font-size:.85rem;letter-spacing:.08em;color:var(--ink-soft);
+}
+.seal{
+  width:64px;height:64px;border-radius:50%;
+  background:var(--gold);color:var(--ink);
+  display:grid;place-items:center;text-align:center;line-height:1;
+  font-weight:900;font-size:.68rem;letter-spacing:.04em;
+  box-shadow:inset 0 0 0 4px #fff, inset 0 0 0 6px var(--gold);
+  animation:spin 14s linear infinite;
+}
+.seal b{display:block;font-size:1.25rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* garantia */
+.guar{
+  display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;
+  background:var(--white);border:1.5px solid var(--line);border-radius:28px;padding:2.2rem 2.4rem;
+  box-shadow:var(--shadow);
+}
+.shield{
+  width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #F3C55B, var(--gold));
+  display:grid;place-items:center;text-align:center;color:var(--ink);
+  font-weight:900;line-height:1;box-shadow:inset 0 0 0 6px #fff, inset 0 0 0 9px var(--gold), 0 14px 28px -12px rgba(224,165,38,.8);
+}
+.shield b{display:block;font-family:var(--display);font-weight:400;font-size:2.4rem}
+.shield small{font-size:.7rem;letter-spacing:.1em}
+.guar h2{font-size:clamp(1.5rem,2.8vw,2rem)}
+.guar p{color:var(--ink-soft);margin-top:.6rem}
+
+/* oferta */
+.offer{padding-top:3rem}
+.offer-box{
+  position:relative;max-width:620px;margin:2.4rem auto 0;
+  background:var(--white);border-radius:30px;overflow:hidden;
+  border:3px solid var(--red);
+  box-shadow:0 40px 80px -30px rgba(142,11,32,.55);
+}
+.ribbon-v,.ribbon-h{position:absolute;background:var(--gold);z-index:0;opacity:.95}
+.ribbon-v{top:0;bottom:0;left:50%;width:16px;transform:translateX(-50%)}
+.ribbon-h{display:none}
+.offer-head{
+  position:relative;z-index:1;background:var(--red);color:#fff;text-align:center;padding:1.6rem 1.4rem 1.4rem;
+}
+.offer-head .badge{
+  display:inline-block;background:#fff;color:var(--red);
+  font-size:.72rem;font-weight:900;letter-spacing:.14em;
+  padding:.4rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.offer-head h3{font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1.15}
+.offer-body{position:relative;z-index:1;background:#fff;padding:1.8rem 2rem 2rem}
+.inc{display:grid;gap:.55rem;margin-bottom:1.6rem}
+.inc div{display:flex;gap:.6rem;align-items:flex-start;font-weight:600;font-size:.96rem}
+.inc div .ck{width:22px;height:22px;font-size:.72rem}
+.inc div.star .ck{background:var(--gold);color:var(--ink)}
+.price{text-align:center;padding:1.3rem 0 1.2rem;border-top:2px dashed var(--line)}
+.price .from{color:var(--ink-soft);font-weight:600}
+.price .from s{color:var(--red)}
+.price .to{
+  font-family:var(--display);font-size:clamp(3rem, 9vw, 4.2rem);line-height:1;color:var(--pine);
+  margin:.3rem 0;
+}
+.price .to small{font-family:var(--body);font-size:1rem;font-weight:800;vertical-align:super;margin-right:.2rem}
+.price .cond{font-size:.9rem;font-weight:700;color:var(--ink-soft)}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem 1.2rem;margin-top:1.2rem;font-size:.84rem;font-weight:700;color:var(--ink-soft)}
+.urgent{
+  margin-top:1rem;text-align:center;font-family:var(--hand);font-size:1.3rem;color:var(--red);
+}
+
+/* faq-like closing + footer */
+footer{padding:2.6rem 0 3.4rem;text-align:center;font-size:.85rem;color:var(--ink-soft);border-top:1.5px solid var(--line)}
+
+/* ---------- LIGHTBOX ---------- */
+.lb{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(20,16,14,.86);backdrop-filter:blur(6px);
+  align-items:center;justify-content:center;padding:4.5rem 1rem 5.5rem;
+}
+.lb.open{display:flex;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}}
+.lb-sheet{
+  height:100%;max-height:86vh;aspect-ratio:420/594;max-width:92vw;
+  background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);
+  animation:pop .35s cubic-bezier(.2,.9,.3,1.2);
+}
+@keyframes pop{from{transform:scale(.9) rotate(-2deg);opacity:0}}
+.lb-sheet svg{width:100%;height:100%}
+.lb-close{
+  position:absolute;top:1rem;right:1rem;
+  background:#fff;color:var(--ink);border:0;border-radius:999px;
+  font-weight:800;padding:.6rem 1rem;cursor:pointer;
+}
+.lb-nav{position:absolute;bottom:1.2rem;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:1rem;color:#fff}
+.lb-nav .arrow{border-color:#fff}
+
+/* ---------- REVEAL ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.load{opacity:0;transform:translateY(18px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,0s)}
+@keyframes up{to{opacity:1;transform:none}}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 980px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .stage-note{top:-1.9rem;right:4%}
+  .adv-grid{grid-template-columns:1fr 1fr}
+  .adv:nth-child(even){margin-top:0}
+  .days{grid-template-columns:1fr 1fr}
+  .day:nth-child(2n),.day:nth-child(2n):hover{transform:none}
+  .day:last-child{grid-column:1 / -1}
+  .list-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 640px){
+  .hero{padding:2.6rem 0 3.6rem}
+  .chips{grid-template-columns:1fr 1fr;gap:.55rem}
+  .chip{font-size:.84rem;padding:.6rem .65rem}
+  .chip span{width:32px;height:32px;font-size:1rem}
+  .cta-row .btn{width:100%}
+  .who-grid,.adv-grid,.days,.list-grid,.bonus-grid{grid-template-columns:1fr}
+  .who-card:nth-child(2),.who-card:nth-child(2):hover{transform:none}
+  .sheet.is-prev{transform:translate(-96%,-48%) rotate(-9deg) scale(.74)}
+  .sheet.is-next{transform:translate(-4%,-48%) rotate(8deg) scale(.74)}
+  .guar{grid-template-columns:1fr;text-align:center;justify-items:center;padding:1.8rem 1.4rem}
+  .offer-body{padding:1.5rem 1.3rem 1.7rem}
+  .map-note{grid-template-columns:1fr;text-align:center}
+  section{padding:4rem 0}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .rv,.load{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">🎄 Oferta de Natal encerra em <b id="timer">30:00</b></div>
+
+<header class="hero">
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow load" style="--d:.05s"><i>🔔</i> Para a última semana antes do recesso</span>
+      <h1 class="load" style="--d:.15s">60 Atividades de Natal para a Educação Infantil, Organizadas em <em>5 Dias de Aula</em> e Prontas para Imprimir</h1>
+      <p class="sub load" style="--d:.25s">Para a <strong>professora</strong> que quer fechar o ano sem passar o domingo montando atividade, e para a <strong>família</strong> que quer a criança aprendendo e se divertindo nas férias de Natal.</p>
+
+      <div class="chips">
+        <div class="chip load" style="--d:.32s"><span>🎄</span>60 atividades</div>
+        <div class="chip load" style="--d:.38s"><span>📅</span>5 dias de aula</div>
+        <div class="chip load" style="--d:.44s"><span>📌</span>Código BNCC em cada folha</div>
+        <div class="chip load" style="--d:.5s"><span>🖨️</span>A4, colorido ou preto e branco</div>
+      </div>
+
+      <div class="cta-row load" style="--d:.58s">
+        <a href="#oferta" class="btn">Quero a semana pronta <span class="arr">→</span></a>
+        <p class="micro">De R$ 47,90 por <b>R$ 16,90</b> · acesso imediato</p>
+      </div>
+    </div>
+
+    <div class="stage-wrap load" style="--d:.3s">
+      <span class="stage-note">espia por dentro ↓</span>
+      <div class="stage" id="stage" aria-roledescription="carrossel" aria-label="Páginas de amostra do material"></div>
+      <div class="stage-ctrl">
+        <button class="arrow" id="prev" aria-label="Página anterior">‹</button>
+        <span class="count" id="count">1 / 6</span>
+        <button class="arrow" id="next" aria-label="Próxima página">›</button>
+      </div>
+      <p class="hint">Toque numa página para ampliar</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- PARA QUEM -->
+  <section class="who">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Para quem é</span>
+        <h2>Feito para quem ensina e para quem cuida</h2>
+      </div>
+      <div class="who-grid">
+        <article class="who-card rv" style="--d:.05s">
+          <span class="doodle">✏️</span>
+          <span class="tag">SOU PROFESSORA</span>
+          <h3>A semana já vem montada</h3>
+          <p>Cada dia tem 12 atividades na ordem certa, com o campo de experiência e o código da BNCC impressos na própria folha. É imprimir, entregar para a turma e registrar no planejamento.</p>
+        </article>
+        <article class="who-card rv" style="--d:.15s">
+          <span class="doodle">🏡</span>
+          <span class="tag">SOU MÃE OU PAI</span>
+          <h3>Natal sem tela e com aprendizado</h3>
+          <p>Atividades de recortar, contar, pintar e escrever que seguram a criança na mesa por um bom tempo e ainda reforçam o que ela aprendeu na escola durante o ano.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANTAGENS -->
+  <section>
+    <div class="wrap">
+      <div class="rv">
+        <span class="kicker">Por que funciona</span>
+        <h2>4 vantagens de ter a semana inteira pronta</h2>
+      </div>
+      <div class="adv-grid">
+        <div class="adv rv" style="--d:.05s"><span class="n">01</span><h3>Domingo livre</h3><p>O planejamento da última semana já está resolvido. Nada de garimpar atividade solta na internet às onze da noite.</p></div>
+        <div class="adv rv" style="--d:.12s"><span class="n">02</span><h3>BNCC no papel</h3><p>Cada folha traz o código e o campo de experiência, prontos para o plano de aula e para o relatório da coordenação.</p></div>
+        <div class="adv rv" style="--d:.19s"><span class="n">03</span><h3>Turma ocupada e feliz</h3><p>Recorte, colagem, contagem e pintura em clima de festa. A criança aprende sem perceber que está estudando.</p></div>
+        <div class="adv rv" style="--d:.26s"><span class="n">04</span><h3>Imprime e usa</h3><p>Folhas em A4 que ficam lindas em preto e branco. Sem montar, sem adaptar e sem gastar tinta colorida à toa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="map">
+    <div class="wrap">
+      <div class="rv">
+        <span class="kicker">O mapa do material</span>
+        <h2>Do primeiro dia à festa de encerramento</h2>
+        <p class="lead">60 atividades em 5 dias, cada dia com um foco de aprendizagem e uma meta clara para a turma.</p>
+      </div>
+      <div class="days">
+        <div class="day rv" style="--d:.04s">
+          <span class="dn">Dia 1 <b>12 atividades</b></span>
+          <h3>Mãozinhas de Natal</h3>
+          <p>Coordenação motora fina com pontilhados, recorte e colagem.</p>
+          <span class="goal">recortar e colar seguindo o contorno</span>
+          <span class="bncc">BNCC · EI03CG05</span>
+        </div>
+        <div class="day rv" style="--d:.1s">
+          <span class="dn">Dia 2 <b>12 atividades</b></span>
+          <h3>Contando o Natal</h3>
+          <p>Contagem, numerais e relação entre número e quantidade.</p>
+          <span class="goal">relacionar número e quantidade até 10</span>
+          <span class="bncc">BNCC · EI03ET07</span>
+        </div>
+        <div class="day rv" style="--d:.16s">
+          <span class="dn">Dia 3 <b>12 atividades</b></span>
+          <h3>Letras que brilham</h3>
+          <p>Letra inicial, nome das figuras e escrita espontânea.</p>
+          <span class="goal">reconhecer a letra inicial das palavras do Natal</span>
+          <span class="bncc">BNCC · EI03EF09</span>
+        </div>
+        <div class="day rv" style="--d:.22s">
+          <span class="dn">Dia 4 <b>12 atividades</b></span>
+          <h3>Detetives do Natal</h3>
+          <p>Sequência lógica, sombras, diferenças e quebra-cabeça.</p>
+          <span class="goal">observar, comparar e completar padrões</span>
+          <span class="bncc">BNCC · EI03ET05</span>
+        </div>
+        <div class="day rv" style="--d:.28s">
+          <span class="dn">Dia 5 <b>12 atividades</b></span>
+          <h3>Festa de Natal</h3>
+          <p>Arte livre, cartão para a família e cartinha ao Papai Noel.</p>
+          <span class="goal">criar e levar uma lembrança para casa</span>
+          <span class="bncc">BNCC · EI03TS02</span>
+        </div>
+      </div>
+      <div class="map-note rv">
+        <span class="ic">🎁</span>
+        <p>As atividades de cada dia seguem do mais simples para o mais desafiador. No quinto dia, a criança leva para casa o cartão de Natal que ela mesma pintou, e a família vê na prática o que foi trabalhado na escola.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATERIAL -->
+  <section>
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">O material</span>
+        <h2>Tudo o que você recebe</h2>
+      </div>
+      <div class="list-grid">
+        <div class="li rv"><span class="ck">✓</span>60 atividades em PDF prontas para imprimir</div>
+        <div class="li rv" style="--d:.04s"><span class="ck">✓</span>Organização em 5 dias de aula</div>
+        <div class="li rv" style="--d:.08s"><span class="ck">✓</span>Código BNCC e campo de experiência em cada folha</div>
+        <div class="li rv"><span class="ck">✓</span>Objetivo da atividade escrito no rodapé</div>
+        <div class="li rv" style="--d:.04s"><span class="ck">✓</span>Ordem de dificuldade dentro de cada dia</div>
+        <div class="li rv" style="--d:.08s"><span class="ck">✓</span>Atividades de recorte e colagem</div>
+        <div class="li rv"><span class="ck">✓</span>Contagem e numerais até 10</div>
+        <div class="li rv" style="--d:.04s"><span class="ck">✓</span>Letra inicial e escrita do nome</div>
+        <div class="li rv" style="--d:.08s"><span class="ck">✓</span>Sequência lógica, sombras e diferenças</div>
+        <div class="li rv"><span class="ck">✓</span>Desenho livre "Como vai ser o meu Natal"</div>
+        <div class="li rv" style="--d:.04s"><span class="ck">✓</span>Arte pensada para imprimir em preto e branco</div>
+        <div class="li rv" style="--d:.08s"><span class="ck">✓</span>Ficha de planejamento da semana para a coordenação</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÔNUS -->
+  <section class="bonus">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">De presente</span>
+        <h2>+4 bônus grátis inclusos</h2>
+      </div>
+      <div class="bonus-grid">
+        <div class="bn rv"><span class="gift">✉️</span><span class="lbl">BÔNUS 01 · GRÁTIS</span><h3>Cartinha para o Papai Noel</h3><p>3 modelos com espaço para o nome, a idade e o desenho do presente dos sonhos.</p><span class="val"><s>R$ 12,90</s> · <b>hoje grátis</b></span></div>
+        <div class="bn rv" style="--d:.08s"><span class="gift">💌</span><span class="lbl">BÔNUS 02 · GRÁTIS</span><h3>Cartões de Natal para colorir</h3><p>Cartões com mensagens curtas para a criança pintar, recortar e entregar para a família.</p><span class="val"><s>R$ 9,90</s> · <b>hoje grátis</b></span></div>
+        <div class="bn rv"><span class="gift">🧠</span><span class="lbl">BÔNUS 03 · GRÁTIS 🎁</span><h3>Jogo da Memória de Natal</h3><p>Fichas ilustradas para imprimir duas vezes e jogar em duplas na roda ou em casa.</p><span class="val"><s>R$ 9,90</s> · <b>hoje grátis</b></span></div>
+        <div class="bn rv" style="--d:.08s"><span class="gift">📝</span><span class="lbl">BÔNUS 04 · GRÁTIS 🎁</span><h3>Bilhete de Boas Festas para as famílias</h3><p>Modelo editável para a professora se despedir da turma e desejar boas férias aos pais.</p><span class="val"><s>R$ 7,90</s> · <b>hoje grátis</b></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA MEIO -->
+  <div class="mid-cta">
+    <div class="narrow rv">
+      <a href="#oferta" class="btn red">Quero a Semana de Natal <span class="arr">→</span></a>
+      <div class="risk"><span class="seal"><span><b>30</b>DIAS</span></span> COMPRE SEM RISCO</div>
+    </div>
+  </div>
+
+  <!-- GARANTIA -->
+  <section style="padding-top:1rem">
+    <div class="narrow">
+      <div class="guar rv">
+        <div class="shield"><span><b>30</b><small>DIAS</small></span></div>
+        <div>
+          <h2>Garantia incondicional de 30 dias</h2>
+          <p>Imprima, use com a turma ou com seu filho e veja se faz sentido. Se por qualquer motivo não gostar, devolvemos 100% do valor. Sem perguntas e sem burocracia. O risco fica todo com a gente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="offer" id="oferta">
+    <div class="wrap">
+      <div class="center rv">
+        <span class="kicker">Oferta de Natal</span>
+        <h2>Leve a semana inteira por um preço único</h2>
+      </div>
+      <div class="offer-box rv">
+        <span class="ribbon-v" aria-hidden="true"></span>
+        <div class="offer-head">
+          <span class="badge">OFERTA POR TEMPO LIMITADO</span>
+          <h3>Semana de Natal Pronta na Educação Infantil</h3>
+        </div>
+        <div class="offer-body">
+          <div class="inc">
+            <div><span class="ck">✓</span>60 atividades de Natal prontas para imprimir</div>
+            <div><span class="ck">✓</span>Organização em 5 dias de aula</div>
+            <div><span class="ck">✓</span>Código BNCC e campo de experiência em cada folha</div>
+            <div><span class="ck">✓</span>Objetivo de cada atividade no rodapé</div>
+            <div><span class="ck">✓</span>Recorte, colagem, contagem, letras e lógica</div>
+            <div><span class="ck">✓</span>Ficha de planejamento da semana</div>
+            <div class="star"><span class="ck">★</span>Bônus 01: Cartinha para o Papai Noel</div>
+            <div class="star"><span class="ck">★</span>Bônus 02: Cartões de Natal para colorir</div>
+            <div class="star"><span class="ck">★</span>Bônus 03: Jogo da Memória de Natal</div>
+            <div class="star"><span class="ck">★</span>Bônus 04: Bilhete de Boas Festas para as famílias</div>
+          </div>
+          <div class="price">
+            <p class="from">De <s>R$ 47,90</s> por apenas</p>
+            <p class="to"><small>R$</small>16,90</p>
+            <p class="cond">pagamento único · acesso imediato no seu e-mail</p>
+          </div>
+          <a href="#" class="btn full buy">Quero a semana de Natal pronta <span class="arr">→</span></a>
+          <div class="trust"><span>🔒 Compra protegida</span><span>⚡ Acesso imediato</span><span>↩️ 30 dias de garantia</span></div>
+          <p class="urgent">compra hoje, imprime hoje, usa amanhã ✨</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Semana de Natal Pronta. Todos os direitos reservados.</div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Página ampliada">
+  <button class="lb-close" id="lbClose">✕ Fechar</button>
+  <div class="lb-sheet" id="lbSheet"></div>
+  <div class="lb-nav">
+    <button class="arrow" id="lbPrev" aria-label="Página anterior">‹</button>
+    <span class="count" id="lbCount">1 / 6</span>
+    <button class="arrow" id="lbNext" aria-label="Próxima página">›</button>
+  </div>
+</div>
+
+<script>
+/* ===== CONFIG ===== */
+const CHECKOUT_URL = "COLE_AQUI_O_LINK_DO_CHECKOUT";
+
+/* ===== ILUSTRAÇÕES DAS FOLHAS (amostras originais) ===== */
+const INK = "#1E1A17", RED = "#C8102E", PINE = "#0F5132", GOLD = "#E0A526";
+const st = f => f ? `fill="${INK}" stroke="${INK}"` : `fill="#fff" stroke="${INK}"`;
+
+function tree(x, y, s, f){
+  return `<g ${st(f)} stroke-width="2.6" stroke-linejoin="round">
+    <rect x="${x-6*s}" y="${y+54*s}" width="${12*s}" height="${11*s}" rx="2"/>
+    <polygon points="${x},${y+24*s} ${x-30*s},${y+56*s} ${x+30*s},${y+56*s}"/>
+    <polygon points="${x},${y+11*s} ${x-24*s},${y+38*s} ${x+24*s},${y+38*s}"/>
+    <polygon points="${x},${y} ${x-17*s},${y+22*s} ${x+17*s},${y+22*s}"/></g>`;
+}
+function ornament(cx, cy, r, f){
+  return `<g ${st(f)} stroke-width="2.6">
+    <rect x="${cx-r*.32}" y="${cy-r-r*.36}" width="${r*.64}" height="${r*.42}" rx="2"/>
+    <circle cx="${cx}" cy="${cy}" r="${r}"/>
+    ${f ? "" : `<path d="M${cx-r*.92} ${cy+r*.1} Q${cx} ${cy+r*.6} ${cx+r*.92} ${cy+r*.1}" fill="none"/>`}</g>`;
+}
+function star(cx, cy, r, f){
+  let p = [];
+  for(let i=0;i<10;i++){
+    const a = -Math.PI/2 + i*Math.PI/5, rr = i%2 ? r*.45 : r;
+    p.push((cx+rr*Math.cos(a)).toFixed(1)+","+(cy+rr*Math.sin(a)).toFixed(1));
+  }
+  return `<polygon points="${p.join(" ")}" ${st(f)} stroke-width="2.6" stroke-linejoin="round"/>`;
+}
+function gift(cx, cy, w, h, f){
+  const x = cx-w/2, y = cy-h/2;
+  return `<g ${st(f)} stroke-width="2.6" stroke-linejoin="round">
+    <ellipse cx="${cx-w*.17}" cy="${y-2}" rx="${w*.17}" ry="${h*.12}"/>
+    <ellipse cx="${cx+w*.17}" cy="${y-2}" rx="${w*.17}" ry="${h*.12}"/>
+    <rect x="${x+w*.06}" y="${y+h*.24}" width="${w*.88}" height="${h*.76}"/>
+    <rect x="${x}" y="${y}" width="${w}" height="${h*.26}"/>
+    ${f ? "" : `<line x1="${cx}" y1="${y}" x2="${cx}" y2="${y+h}"/>`}</g>`;
+}
+function bell(cx, cy, s, f){
+  return `<g ${st(f)} stroke-width="2.6" stroke-linejoin="round">
+    <circle cx="${cx}" cy="${cy-19*s}" r="${3.5*s}"/>
+    <circle cx="${cx}" cy="${cy+18*s}" r="${4.5*s}"/>
+    <path d="M${cx-14*s} ${cy+11*s} Q${cx-14*s} ${cy-16*s} ${cx} ${cy-16*s} Q${cx+14*s} ${cy-16*s} ${cx+14*s} ${cy+11*s} L${cx+19*s} ${cy+16*s} L${cx-19*s} ${cy+16*s} Z"/></g>`;
+}
+function candy(cx, cy, s, f){
+  const d = `M${cx-6*s} ${cy+22*s} L${cx-6*s} ${cy-8*s} Q${cx-6*s} ${cy-20*s} ${cx+4*s} ${cy-20*s} Q${cx+14*s} ${cy-20*s} ${cx+14*s} ${cy-10*s}`;
+  return f
+    ? `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${10*s}" stroke-linecap="round"/>`
+    : `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${10*s}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="${10*s-5}" stroke-linecap="round"/>`;
+}
+
+function frame(o){
+  const c = o.color;
+  const lines = o.title.map((t,i)=>`<text x="210" y="${96+i*21}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${INK}">${t}</text>`).join("");
+  return `<svg viewBox="0 0 420 594" xmlns="http://www.w3.org/2000/svg" font-family="Figtree, sans-serif" role="img" aria-label="${o.label}">
+    <rect width="420" height="594" fill="#fff"/>
+    <rect x="12" y="12" width="396" height="570" rx="18" fill="none" stroke="${c}" stroke-width="3" stroke-dasharray="11 7"/>
+    ${star(34,34,9,false).replace(`fill="#fff"`,`fill="${GOLD}"`)}
+    ${star(386,560,9,false).replace(`fill="#fff"`,`fill="${GOLD}"`)}
+    <text x="38" y="62" font-size="12.5" font-weight="800" fill="${INK}">NOME:</text>
+    <line x1="84" y1="63" x2="292" y2="63" stroke="${INK}" stroke-width="1.4"/>
+    <rect x="308" y="47" width="88" height="22" rx="11" fill="${c}"/>
+    <text x="352" y="62" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${o.code}</text>
+    ${lines}
+    ${o.body}
+    <text x="210" y="568" text-anchor="middle" font-size="10.5" font-weight="700" fill="${c}" letter-spacing=".6">${o.foot}</text>
+  </svg>`;
+}
+
+/* 1. Conte e pinte o número */
+function sheetCount(){
+  const rows = [{n:3, opts:[2,3,4]}, {n:5, opts:[5,3,6]}, {n:2, opts:[1,4,2]}];
+  let b = "";
+  rows.forEach((r,i)=>{
+    const y = 150 + i*132;
+    b += `<rect x="30" y="${y}" width="360" height="112" rx="16" fill="#fff" stroke="#D9CFBE" stroke-width="2"/>`;
+    for(let k=0;k<r.n;k++){
+      b += ornament(62 + k*38, y+60 + (k%2? -12: 10), 14, false);
+    }
+    r.opts.forEach((o,j)=>{
+      b += `<circle cx="${290+j*36}" cy="${y+56}" r="15" fill="#fff" stroke="${INK}" stroke-width="2.4"/>
+            <text x="${290+j*36}" y="${y+63}" text-anchor="middle" font-size="19" font-weight="800" fill="${INK}">${o}</text>`;
+    });
+  });
+  return frame({label:"Atividade: conte os enfeites e pinte o número", code:"EI03ET07", color:RED,
+    title:["CONTE OS ENFEITES E PINTE","O NÚMERO CERTO:"], body:b, foot:"DIA 2 · CONTANDO O NATAL"});
+}
+
+/* 2. Pontilhado */
+function sheetDots(){
+  let b = "";
+  const paths = [
+    y=>`M88 ${y} L330 ${y}`,
+    y=>{let d=`M88 ${y}`;for(let x=88,k=0;x<330;x+=30,k++){d+=` L${x+15} ${y+(k%2?18:-18)} L${x+30} ${y}`;}return d;},
+    y=>{let d=`M88 ${y}`;for(let x=88;x<330;x+=60){d+=` Q${x+15} ${y-26} ${x+30} ${y} Q${x+45} ${y+26} ${x+60} ${y}`;}return d;},
+    y=>{let d=`M88 ${y}`;for(let x=88;x<330;x+=40){d+=` A20 20 0 0 1 ${x+40} ${y}`;}return d;}
+  ];
+  paths.forEach((p,i)=>{
+    const y = 172 + i*100;
+    b += star(56, y, 20, false);
+    b += `<path d="${p(y)}" fill="none" stroke="#8C8279" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/>`;
+    b += gift(362, y+2, 40, 40, false);
+  });
+  return frame({label:"Atividade: cubra o pontilhado", code:"EI03CG05", color:PINE,
+    title:["CUBRA O PONTILHADO E LEVE","CADA ESTRELA ATÉ O PRESENTE:"], body:b, foot:"DIA 1 · MÃOZINHAS DE NATAL"});
+}
+
+/* 3. Ligue às sombras */
+function sheetShadow(){
+  const left = [
+    y=>tree(105, y-34, 1, false),
+    y=>bell(105, y, 1.25, false),
+    y=>star(105, y, 30, false),
+    y=>gift(105, y+2, 52, 52, false)
+  ];
+  const right = [
+    y=>gift(318, y+2, 52, 52, true),
+    y=>star(318, y, 30, true),
+    y=>tree(318, y-34, 1, true),
+    y=>bell(318, y, 1.25, true)
+  ];
+  let b = "";
+  for(let i=0;i<4;i++){
+    const y = 178 + i*98;
+    b += left[i](y) + right[i](y);
+    b += `<circle cx="168" cy="${y}" r="5.5" fill="${INK}"/><circle cx="255" cy="${y}" r="5.5" fill="${INK}"/>`;
+  }
+  return frame({label:"Atividade: ligue cada desenho à sua sombra", code:"EI03ET05", color:RED,
+    title:["LIGUE CADA DESENHO","À SUA SOMBRA:"], body:b, foot:"DIA 4 · DETETIVES DO NATAL"});
+}
+
+/* 4. Sequência */
+function sheetSeq(){
+  const S = {
+    st:(x,y)=>star(x,y,19,false), be:(x,y)=>bell(x,y,.95,false), tr:(x,y)=>tree(x,y-27,.8,false),
+    or:(x,y)=>ornament(x,y+3,15,false), gi:(x,y)=>gift(x,y+3,34,34,false), ca:(x,y)=>candy(x,y,1,false)
+  };
+  const rows = [["st","be","st","be","st"],["tr","tr","or","tr","tr"],["gi","ca","gi","ca","gi"],["be","st","or","be","st"]];
+  let b = "";
+  rows.forEach((r,i)=>{
+    const y = 180 + i*98;
+    b += `<rect x="26" y="${y-42}" width="368" height="84" rx="14" fill="${i%2? "#FBF6EC":"#fff"}" stroke="#D9CFBE" stroke-width="1.6"/>`;
+    r.forEach((k,j)=>{ b += S[k](62 + j*58, y); });
+    b += `<rect x="334" y="${y-30}" width="50" height="60" rx="10" fill="#fff" stroke="${RED}" stroke-width="2.4" stroke-dasharray="6 5"/>
+          <text x="359" y="${y+11}" text-anchor="middle" font-size="30" font-weight="800" fill="${RED}">?</text>`;
+  });
+  return frame({label:"Atividade: complete a sequência", code:"EI03ET05", color:PINE,
+    title:["OBSERVE A SEQUÊNCIA E DESENHE","O QUE VEM DEPOIS:"], body:b, foot:"DIA 4 · DETETIVES DO NATAL"});
+}
+
+/* 5. Letra inicial */
+function sheetLetter(){
+  const items = [
+    {draw:y=>tree(84,y-36,1,false), word:"_RVORE", opts:["E","A","O"]},
+    {draw:y=>bell(84,y-2,1.3,false), word:"_INO", opts:["C","R","S"]},
+    {draw:y=>star(84,y-4,30,false), word:"_STRELA", opts:["E","A","I"]},
+    {draw:y=>gift(84,y-2,52,50,false), word:"_RESENTE", opts:["B","P","T"]}
+  ];
+  let b = "";
+  items.forEach((it,i)=>{
+    const y = 182 + i*98;
+    b += it.draw(y);
+    b += `<text x="140" y="${y+6}" font-size="15" font-weight="800" fill="${INK}" letter-spacing="3">${it.word}</text>`;
+    it.opts.forEach((o,j)=>{
+      b += `<circle cx="${300+j*36}" cy="${y}" r="15" fill="#fff" stroke="${INK}" stroke-width="2.4"/>
+            <text x="${300+j*36}" y="${y+7}" text-anchor="middle" font-size="18" font-weight="800" fill="${INK}">${o}</text>`;
+    });
+    if(i<3) b += `<line x1="40" y1="${y+48}" x2="380" y2="${y+48}" stroke="#E6DCC8" stroke-width="1.5" stroke-dasharray="4 5"/>`;
+  });
+  return frame({label:"Atividade: pinte a letra inicial", code:"EI03EF09", color:RED,
+    title:["PINTE A LETRA QUE COMEÇA","O NOME DE CADA DESENHO:"], body:b, foot:"DIA 3 · LETRAS QUE BRILHAM"});
+}
+
+/* 6. Cartinha */
+function sheetLetterSanta(){
+  let b = `
+    <text x="40" y="160" font-size="15" font-weight="700" fill="${INK}">Querido Papai Noel,</text>
+    <text x="40" y="196" font-size="13" font-weight="600" fill="${INK}">Meu nome é</text>
+    <line x1="120" y1="197" x2="380" y2="197" stroke="${INK}" stroke-width="1.3"/>
+    <text x="40" y="228" font-size="13" font-weight="600" fill="${INK}">Eu tenho</text>
+    <line x1="104" y1="229" x2="150" y2="229" stroke="${INK}" stroke-width="1.3"/>
+    <text x="156" y="228" font-size="13" font-weight="600" fill="${INK}">anos.</text>
+    <text x="40" y="262" font-size="13" font-weight="600" fill="${INK}">Este ano eu me comportei:</text>`;
+  ["MUITO BEM","BEM","QUASE SEMPRE"].forEach((t,i)=>{
+    const x = 40 + i*118;
+    b += `<rect x="${x}" y="274" width="18" height="18" rx="4" fill="#fff" stroke="${INK}" stroke-width="2"/>
+          <text x="${x+25}" y="288" font-size="11.5" font-weight="800" fill="${INK}">${t}</text>`;
+  });
+  b += `<text x="40" y="326" font-size="13" font-weight="600" fill="${INK}">Eu gostaria de ganhar:</text>
+    <rect x="40" y="338" width="340" height="168" rx="16" fill="#FBF6EC" stroke="${INK}" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="210" y="428" text-anchor="middle" font-size="12" font-weight="600" fill="#8C8279">desenhe aqui o seu presente</text>
+    ${tree(352, 446, .7, false)}
+    <text x="40" y="536" font-size="13" font-weight="600" fill="${INK}">Com carinho,</text>
+    <line x1="128" y1="537" x2="300" y2="537" stroke="${INK}" stroke-width="1.3"/>`;
+  return frame({label:"Bônus: cartinha para o Papai Noel", code:"EI03EF09", color:PINE,
+    title:["CARTINHA PARA O","PAPAI NOEL"], body:b, foot:"BÔNUS · CARTINHA PARA O PAPAI NOEL"});
+}
+
+const SHEETS = [sheetCount(), sheetDots(), sheetShadow(), sheetSeq(), sheetLetter(), sheetLetterSanta()];
+
+/* ===== CARROSSEL ===== */
+const stage = document.getElementById("stage");
+const countEl = document.getElementById("count");
+let idx = 0;
+SHEETS.forEach((svg,i)=>{
+  const d = document.createElement("div");
+  d.className = "sheet";
+  d.innerHTML = svg + `<span class="zoom">🔍 Ampliar</span>`;
+  d.addEventListener("click", ()=>{
+    if(i === idx) openLB(i);
+    else go(i);
+  });
+  stage.appendChild(d);
+});
+const sheets = [...stage.children];
+function render(){
+  const n = sheets.length;
+  sheets.forEach((el,i)=>{
+    el.classList.remove("is-active","is-prev","is-next","is-hidden");
+    if(i === idx) el.classList.add("is-active");
+    else if(i === (idx-1+n)%n) el.classList.add("is-prev");
+    else if(i === (idx+1)%n) el.classList.add("is-next");
+    else el.classList.add("is-hidden");
+  });
+  countEl.textContent = `${idx+1} / ${n}`;
+}
+function go(i){ idx = (i + sheets.length) % sheets.length; render(); }
+document.getElementById("prev").onclick = ()=>go(idx-1);
+document.getElementById("next").onclick = ()=>go(idx+1);
+let sx = null;
+stage.addEventListener("pointerdown", e=>{ sx = e.clientX; });
+stage.addEventListener("pointerup", e=>{
+  if(sx === null) return;
+  const dx = e.clientX - sx; sx = null;
+  if(Math.abs(dx) > 40){ go(idx + (dx < 0 ? 1 : -1)); }
+});
+render();
+let auto = setInterval(()=>go(idx+1), 4200);
+stage.addEventListener("pointerenter", ()=>clearInterval(auto));
+
+/* ===== LIGHTBOX ===== */
+const lb = document.getElementById("lb"), lbSheet = document.getElementById("lbSheet"), lbCount = document.getElementById("lbCount");
+let li = 0;
+function paintLB(){ lbSheet.innerHTML = SHEETS[li]; lbCount.textContent = `${li+1} / ${SHEETS.length}`; }
+function openLB(i){ li = i; paintLB(); lb.classList.add("open"); document.body.style.overflow = "hidden"; clearInterval(auto); }
+function closeLB(){ lb.classList.remove("open"); document.body.style.overflow = ""; go(li); }
+document.getElementById("lbClose").onclick = closeLB;
+document.getElementById("lbPrev").onclick = ()=>{ li = (li-1+SHEETS.length)%SHEETS.length; paintLB(); };
+document.getElementById("lbNext").onclick = ()=>{ li = (li+1)%SHEETS.length; paintLB(); };
+lb.addEventListener("click", e=>{ if(e.target === lb) closeLB(); });
+document.addEventListener("keydown", e=>{
+  if(!lb.classList.contains("open")) return;
+  if(e.key === "Escape") closeLB();
+  if(e.key === "ArrowRight") document.getElementById("lbNext").click();
+  if(e.key === "ArrowLeft") document.getElementById("lbPrev").click();
+});
+
+/* ===== TIMER 30 MIN ===== */
+(function(){
+  const el = document.getElementById("timer");
+  let end;
+  try{
+    end = parseInt(sessionStorage.getItem("natal_end") || "0", 10);
+    if(!end || end < Date.now()){ end = Date.now() + 30*60*1000; sessionStorage.setItem("natal_end", end); }
+  }catch(e){ end = Date.now() + 30*60*1000; }
+  function tick(){
+    let s = Math.max(0, Math.round((end - Date.now())/1000));
+    el.textContent = String(Math.floor(s/60)).padStart(2,"0") + ":" + String(s%60).padStart(2,"0");
+  }
+  tick(); setInterval(tick, 1000);
+})();
+
+/* ===== NEVE ===== */
+(function(){
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const box = document.getElementById("snow");
+  for(let i=0;i<26;i++){
+    const f = document.createElement("span");
+    const size = 3 + Math.random()*6;
+    f.className = "flake";
+    f.style.cssText = `left:${Math.random()*100}%;width:${size}px;height:${size}px;opacity:${.5+Math.random()*.5};animation-duration:${9+Math.random()*12}s;animation-delay:${-Math.random()*20}s;--dx:${(Math.random()*80-40).toFixed(0)}px`;
+    box.appendChild(f);
+  }
+})();
+
+/* ===== REVEAL ON SCROLL ===== */
+(function(){
+  const els = document.querySelectorAll(".rv");
+  if(!("IntersectionObserver" in window)){ els.forEach(e=>e.classList.add("in")); return; }
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, {threshold:.14});
+  els.forEach(e=>io.observe(e));
+})();
+
+/* ===== CHECKOUT ===== */
+document.querySelectorAll(".buy").forEach(a=>{
+  a.addEventListener("click", e=>{
+    if(CHECKOUT_URL.startsWith("http")){ a.href = CHECKOUT_URL; }
+    else { e.preventDefault(); alert("Configure o CHECKOUT_URL no final do arquivo."); }
+  });
+});
+</script>
+</body>
+</html>
